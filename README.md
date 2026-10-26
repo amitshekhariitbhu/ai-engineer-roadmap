@@ -425,6 +425,7 @@ In this step, we will learn how AI works with images and other types of data, an
 - [What are Variational Autoencoders (VAEs)?](https://outcomeschool.com/blog/variational-autoencoders)
 - [How does Super-Resolution work?](https://outcomeschool.com/blog/super-resolution)
 - [How does NeRF (Neural Radiance Fields) work?](https://outcomeschool.com/blog/neural-radiance-fields-nerf)
+- [How does deepfake detection spot AI-generated video?](https://outcomeschool.com/blog/deepfake-detection)
 
 ### Step 16: AI Infrastructure, Deployment, and System Design
 
