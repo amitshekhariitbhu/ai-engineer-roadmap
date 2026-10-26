@@ -530,6 +530,7 @@ In this step, we will learn the hardware that runs AI models, where to deploy a 
 - [How do guardrails keep a voice agent safe on live calls?](https://outcomeschool.com/blog/voice-agent-guardrails)
 - [How do you scale a voice AI agent to thousands of concurrent calls?](https://outcomeschool.com/blog/scaling-voice-agents)
 - [How do you serve a speech LLM with low latency?](https://outcomeschool.com/blog/speech-llm-serving)
+- [How does speculative decoding speed up speech token generation?](https://outcomeschool.com/blog/speculative-decoding-for-speech-tokens)
 - [What drives the cost per minute of a voice AI agent?](https://outcomeschool.com/blog/voice-agent-cost-per-minute)
 
 Supporting reads for AI System Design:
