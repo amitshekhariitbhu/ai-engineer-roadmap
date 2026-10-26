@@ -107,6 +107,7 @@ In this step, we will learn what Machine Learning is, the different ways a machi
 - [Precision vs Recall](https://outcomeschool.com/blog/precision-vs-recall)
 - [How does a confusion matrix work?](https://outcomeschool.com/blog/confusion-matrix)
 - [How does the ROC curve and AUC work?](https://outcomeschool.com/blog/roc-curve-and-auc)
+- [How does SMOTE handle imbalanced datasets?](https://outcomeschool.com/blog/smote-for-imbalanced-datasets)
 - [What is Bayes' Theorem?](https://outcomeschool.com/blog/bayes-theorem)
 - [How does Naive Bayes work?](https://outcomeschool.com/blog/naive-bayes)
 - [What is a p-value and how is it interpreted?](https://outcomeschool.com/blog/p-value)
