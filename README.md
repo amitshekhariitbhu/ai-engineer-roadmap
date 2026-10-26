@@ -442,6 +442,7 @@ In this step, we will learn the hardware that runs AI models, where to deploy a 
 - [How does endpointing decide when the user has finished speaking?](https://outcomeschool.com/blog/endpointing-in-voice-agents)
 - [How do silence-based and model-based turn detection differ?](https://outcomeschool.com/blog/silence-vs-model-based-turn-detection)
 - [How does Voice Activity Projection (VAP) predict who speaks next?](https://outcomeschool.com/blog/voice-activity-projection-vap)
+- [How do you train a turn detection model on conversation data?](https://outcomeschool.com/blog/turn-detection-model-training)
 - [How does dynamic endpointing adapt to how fast a user talks?](https://outcomeschool.com/blog/dynamic-endpointing)
 - [How does a voice agent handle long pauses when the user is thinking?](https://outcomeschool.com/blog/long-pauses-in-voice-agents)
 - [How does a voice agent know a phone number or email is not finished yet?](https://outcomeschool.com/blog/unfinished-input-in-voice-agents)
