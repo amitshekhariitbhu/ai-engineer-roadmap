@@ -392,6 +392,7 @@ In this step, we will learn how AI works with images and other types of data, an
 - [How does flow matching train a generative model?](https://outcomeschool.com/blog/flow-matching)
 - [What are Generative Adversarial Networks (GANs)?](https://outcomeschool.com/blog/generative-adversarial-networks)
 - [What are Variational Autoencoders (VAEs)?](https://outcomeschool.com/blog/variational-autoencoders)
+- [How does Super-Resolution work?](https://outcomeschool.com/blog/super-resolution)
 
 ### Step 16: AI Infrastructure, Deployment, and System Design
 
