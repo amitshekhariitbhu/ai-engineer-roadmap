@@ -157,6 +157,7 @@ In this step, we will learn how a neural network actually learns. We will unders
 - [What is KL Divergence? The Math Explained Step by Step](https://outcomeschool.com/blog/kl-divergence)
 - [What is Dropout in Neural Networks?](https://outcomeschool.com/blog/dropout-in-neural-networks)
 - [How does early stopping work?](https://outcomeschool.com/blog/early-stopping)
+- [Hyperparameter tuning](https://outcomeschool.com/blog/hyperparameter-tuning)
 - [Batch Normalization vs Layer Normalization](https://outcomeschool.com/blog/batch-normalization-vs-layer-normalization)
 - [What is RMSNorm? Root Mean Square Layer Normalization Explained](https://outcomeschool.com/blog/rmsnorm-root-mean-square-layer-normalization)
 - [Convolutional Neural Networks](https://outcomeschool.com/blog/convolutional-neural-network-cnn)
