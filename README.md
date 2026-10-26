@@ -110,6 +110,7 @@ In this step, we will learn what Machine Learning is, the different ways a machi
 - [How does SMOTE handle imbalanced datasets?](https://outcomeschool.com/blog/smote-for-imbalanced-datasets)
 - [What is Bayes' Theorem?](https://outcomeschool.com/blog/bayes-theorem)
 - [How does Naive Bayes work?](https://outcomeschool.com/blog/naive-bayes)
+- [How does a Hidden Markov Model work?](https://outcomeschool.com/blog/hidden-markov-model-hmm)
 - [What is a p-value and how is it interpreted?](https://outcomeschool.com/blog/p-value)
 - [What are L1 and L2 Loss Functions?](https://outcomeschool.com/blog/l1-and-l2-loss-functions)
 - [What is Regularization in Machine Learning? L1 vs L2 Explained](https://outcomeschool.com/blog/regularization-in-machine-learning)
