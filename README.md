@@ -133,6 +133,7 @@ In this step, we will learn what Machine Learning is, the different ways a machi
 - [What is Contrastive Learning?](https://outcomeschool.com/blog/contrastive-learning)
 - [How does a Recommendation System work?](https://outcomeschool.com/blog/recommendation-system)
 - [What is Explainable AI?](https://outcomeschool.com/blog/explainable-ai-xai)
+- [How does Mechanistic Interpretability work?](https://outcomeschool.com/blog/mechanistic-interpretability)
 
 ### Step 2: Deep Learning and Neural Networks
 
