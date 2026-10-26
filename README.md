@@ -118,6 +118,7 @@ In this step, we will learn what Machine Learning is, the different ways a machi
 - [How does Gradient Boosting work?](https://outcomeschool.com/blog/gradient-boosting)
 - [How does a Support Vector Machine (SVM) work?](https://outcomeschool.com/blog/support-vector-machine-svm)
 - [How does K-Means Clustering work?](https://outcomeschool.com/blog/k-means-clustering)
+- [How does Hierarchical Clustering work?](https://outcomeschool.com/blog/hierarchical-clustering)
 - [How does PCA work?](https://outcomeschool.com/blog/principal-component-analysis-pca)
 - [How does Data Augmentation work?](https://outcomeschool.com/blog/data-augmentation)
 - [What is Reinforcement Learning?](https://outcomeschool.com/blog/reinforcement-learning)
