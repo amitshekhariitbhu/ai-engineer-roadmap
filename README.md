@@ -116,6 +116,7 @@ In this step, we will learn what Machine Learning is, the different ways a machi
 - [How does the Bias-Variance Tradeoff work?](https://outcomeschool.com/blog/bias-variance-tradeoff)
 - [How do Decision Trees and Random Forests work?](https://outcomeschool.com/blog/decision-trees-and-random-forests)
 - [How does Gradient Boosting work?](https://outcomeschool.com/blog/gradient-boosting)
+- [How does a Support Vector Machine (SVM) work?](https://outcomeschool.com/blog/support-vector-machine-svm)
 - [How does K-Means Clustering work?](https://outcomeschool.com/blog/k-means-clustering)
 - [How does PCA work?](https://outcomeschool.com/blog/principal-component-analysis-pca)
 - [How does Data Augmentation work?](https://outcomeschool.com/blog/data-augmentation)
