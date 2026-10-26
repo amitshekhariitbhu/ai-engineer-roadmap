@@ -473,6 +473,7 @@ In this step, we will learn the hardware that runs AI models, where to deploy a 
 - [How does a voice agent decide when to end the call?](https://outcomeschool.com/blog/call-ending-in-voice-agents)
 - [How does SSML control how a voice agent speaks?](https://outcomeschool.com/blog/speech-synthesis-markup-language-ssml)
 - [How do pronunciation dictionaries fix how TTS says names and brands?](https://outcomeschool.com/blog/pronunciation-dictionaries-for-tts)
+- [How does an ASR model produce partial and final transcripts?](https://outcomeschool.com/blog/partial-and-final-transcripts)
 - [How does keyword boosting help ASR recognize domain words?](https://outcomeschool.com/blog/keyword-boosting-in-asr)
 - [What is a Spoken Language Model?](https://outcomeschool.com/blog/spoken-language-model)
 - [How does an LLM learn to understand speech with an audio encoder and adapter?](https://outcomeschool.com/blog/audio-encoder-and-adapter)
