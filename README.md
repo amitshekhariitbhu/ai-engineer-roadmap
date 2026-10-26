@@ -373,6 +373,7 @@ In this step, we will learn how to make LLMs faster and cheaper to run. We will 
 - [What is N-gram Speculation in LLMs?](https://outcomeschool.com/blog/n-gram-speculation-in-llms)
 - [What is Medusa? Multi-Head Speculative Decoding Explained](https://outcomeschool.com/blog/decoding-medusa)
 - [What is EAGLE? Feature-Level Speculative Decoding Explained](https://outcomeschool.com/blog/decoding-eagle)
+- [Multi-Token Prediction (MTP)](https://outcomeschool.com/blog/multi-token-prediction-mtp)
 - [How does Model Quantization work?](https://outcomeschool.com/blog/how-does-model-quantization-work)
 - [How does Model Pruning work?](https://outcomeschool.com/blog/model-pruning)
 - [How does GGUF work?](https://outcomeschool.com/blog/how-does-gguf-work)
