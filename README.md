@@ -234,6 +234,7 @@ In this step, we will learn the improvements that modern LLMs add on top of the 
 - [How does Sliding Window Attention work?](https://outcomeschool.com/blog/how-does-sliding-window-attention-work)
 - [How do Attention Sinks work?](https://outcomeschool.com/blog/how-do-attention-sinks-work)
 - [How does Linear Attention work?](https://outcomeschool.com/blog/linear-attention)
+- [How does Mamba work?](https://outcomeschool.com/blog/mamba)
 - [What is Flash Attention and Why Is It So Fast?](https://outcomeschool.com/blog/decoding-flash-attention)
 - [What is DeepSeek-V4 and How Does It Work? Architecture Explained](https://outcomeschool.com/blog/decoding-deepseek-v4)
 
