@@ -223,6 +223,7 @@ In this step, we will learn the improvements that modern LLMs add on top of the 
 
 - [What is Mixture of Experts (MoE)?](https://outcomeschool.com/blog/mixture-of-experts)
 - [What is Grouped Query Attention (GQA)?](https://outcomeschool.com/blog/grouped-query-attention)
+- [How does Multi-Head Latent Attention work?](https://outcomeschool.com/blog/multi-head-latent-attention-mla)
 - [How does Sliding Window Attention work?](https://outcomeschool.com/blog/how-does-sliding-window-attention-work)
 - [How do Attention Sinks work?](https://outcomeschool.com/blog/how-do-attention-sinks-work)
 - [What is Flash Attention and Why Is It So Fast?](https://outcomeschool.com/blog/decoding-flash-attention)
