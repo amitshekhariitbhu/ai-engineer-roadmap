@@ -374,6 +374,7 @@ In this step, we will learn how to make LLMs faster and cheaper to run. We will 
 - [What is Medusa? Multi-Head Speculative Decoding Explained](https://outcomeschool.com/blog/decoding-medusa)
 - [What is EAGLE? Feature-Level Speculative Decoding Explained](https://outcomeschool.com/blog/decoding-eagle)
 - [How does Model Quantization work?](https://outcomeschool.com/blog/how-does-model-quantization-work)
+- [How does Model Pruning work?](https://outcomeschool.com/blog/model-pruning)
 - [How does GGUF work?](https://outcomeschool.com/blog/how-does-gguf-work)
 - [How does llama.cpp run LLMs on everyday hardware?](https://outcomeschool.com/blog/how-does-llama-cpp-run-llms-on-everyday-hardware)
 - [How does Ollama work?](https://outcomeschool.com/blog/how-does-ollama-work)
