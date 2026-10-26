@@ -444,6 +444,7 @@ In this step, we will learn the hardware that runs AI models, where to deploy a 
 - [How does a feature store work?](https://outcomeschool.com/blog/feature-store)
 - [How do data drift and concept drift differ?](https://outcomeschool.com/blog/data-drift-vs-concept-drift)
 - [How does shadow deployment work?](https://outcomeschool.com/blog/shadow-deployment)
+- [How do LLMOps and MLOps differ?](https://outcomeschool.com/blog/llmops-vs-mlops)
 - [Android TensorFlow Lite Machine Learning Example](https://outcomeschool.com/blog/android-tensorflow-lite-machine-learning-example)
 - [What is LLM Routing? How to Send Each Query to the Right LLM](https://outcomeschool.com/blog/llm-routing)
 - [How does an LLM Gateway work?](https://outcomeschool.com/blog/llm-gateway)
