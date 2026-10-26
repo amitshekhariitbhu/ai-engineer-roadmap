@@ -133,6 +133,7 @@ In this step, we will learn what Machine Learning is, the different ways a machi
 - [How does Self-Supervised Learning work?](https://outcomeschool.com/blog/self-supervised-learning)
 - [How does Semi-Supervised Learning work?](https://outcomeschool.com/blog/semi-supervised-learning)
 - [How does Active Learning pick which data to label?](https://outcomeschool.com/blog/active-learning)
+- [How does domain adaptation work?](https://outcomeschool.com/blog/domain-adaptation)
 - [What is Contrastive Learning?](https://outcomeschool.com/blog/contrastive-learning)
 - [How does a Recommendation System work?](https://outcomeschool.com/blog/recommendation-system)
 - [How does learning to rank work?](https://outcomeschool.com/blog/learning-to-rank)
