@@ -167,6 +167,7 @@ In this step, we will learn how a neural network actually learns. We will unders
 - [How does Object Detection work?](https://outcomeschool.com/blog/object-detection)
 - [How does Semantic Segmentation work?](https://outcomeschool.com/blog/semantic-segmentation)
 - [How does a face recognition system work?](https://outcomeschool.com/blog/face-recognition)
+- [How does human pose estimation work?](https://outcomeschool.com/blog/human-pose-estimation)
 - [What is a Recurrent Neural Network (RNN)?](https://outcomeschool.com/blog/recurrent-neural-network)
 - [How do LSTM and GRU work?](https://outcomeschool.com/blog/lstm-and-gru)
 - [What is Teacher Forcing in Sequence Models?](https://outcomeschool.com/blog/teacher-forcing)
