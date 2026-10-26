@@ -467,6 +467,7 @@ In this step, we will learn the hardware that runs AI models, where to deploy a 
 - [How does a voice agent match its tone and emotion to the user?](https://outcomeschool.com/blog/emotion-matching-in-voice-agents)
 - [How do you evaluate a voice AI agent?](https://outcomeschool.com/blog/voice-agent-evaluation)
 - [How do simulated callers test a voice agent automatically?](https://outcomeschool.com/blog/simulated-caller-testing)
+- [What metrics matter for a production voice agent?](https://outcomeschool.com/blog/voice-agent-metrics)
 
 Supporting reads for AI System Design:
 
