@@ -132,6 +132,7 @@ In this step, we will learn what Machine Learning is, the different ways a machi
 - [How does Active Learning pick which data to label?](https://outcomeschool.com/blog/active-learning)
 - [What is Contrastive Learning?](https://outcomeschool.com/blog/contrastive-learning)
 - [How does a Recommendation System work?](https://outcomeschool.com/blog/recommendation-system)
+- [How does learning to rank work?](https://outcomeschool.com/blog/learning-to-rank)
 - [What is Explainable AI?](https://outcomeschool.com/blog/explainable-ai-xai)
 - [How does Mechanistic Interpretability work?](https://outcomeschool.com/blog/mechanistic-interpretability)
 
