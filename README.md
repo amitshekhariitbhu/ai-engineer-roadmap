@@ -120,6 +120,7 @@ In this step, we will learn what Machine Learning is, the different ways a machi
 - [How does K-Means Clustering work?](https://outcomeschool.com/blog/k-means-clustering)
 - [How does Hierarchical Clustering work?](https://outcomeschool.com/blog/hierarchical-clustering)
 - [How does PCA work?](https://outcomeschool.com/blog/principal-component-analysis-pca)
+- [How does t-SNE visualize high-dimensional data?](https://outcomeschool.com/blog/t-sne)
 - [How does Data Augmentation work?](https://outcomeschool.com/blog/data-augmentation)
 - [What is Reinforcement Learning?](https://outcomeschool.com/blog/reinforcement-learning)
 - [What is a Markov Decision Process (MDP)?](https://outcomeschool.com/blog/markov-decision-process-mdp)
