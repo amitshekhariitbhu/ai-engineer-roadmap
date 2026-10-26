@@ -264,6 +264,7 @@ In this step, we will learn how to talk to an LLM so that it gives better answer
 - [How does the System Prompt work?](https://outcomeschool.com/blog/system-prompt)
 - [How does In-Context Learning work?](https://outcomeschool.com/blog/in-context-learning)
 - [How does Chain-of-Thought (CoT) Prompting work?](https://outcomeschool.com/blog/how-does-chain-of-thought-prompting-work)
+- [How does Self-Consistency Prompting work?](https://outcomeschool.com/blog/self-consistency-prompting)
 - [How does Tree of Thoughts work?](https://outcomeschool.com/blog/how-does-tree-of-thoughts-work)
 - [How does Prompt Chaining work?](https://outcomeschool.com/blog/how-does-prompt-chaining-work)
 - [How does Prompt Caching work?](https://outcomeschool.com/blog/how-does-prompt-caching-work)
