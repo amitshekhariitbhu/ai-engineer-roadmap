@@ -491,6 +491,7 @@ In this step, we will learn the hardware that runs AI models, where to deploy a 
 - [How does an LLM learn to understand speech with an audio encoder and adapter?](https://outcomeschool.com/blog/audio-encoder-and-adapter)
 - [Why do speech LLMs lose reasoning ability compared to text LLMs?](https://outcomeschool.com/blog/speech-llm-reasoning-gap)
 - [Why do low frame-rate codecs make speech LLMs faster?](https://outcomeschool.com/blog/low-frame-rate-codecs)
+- [How does finite scalar quantization (FSQ) work for speech tokens?](https://outcomeschool.com/blog/finite-scalar-quantization-fsq)
 - [How does a voice agent handle accents and noisy environments?](https://outcomeschool.com/blog/accents-and-noise-in-voice-agents)
 - [How does a voice agent detect and switch the user's language mid-call?](https://outcomeschool.com/blog/language-switching-in-voice-agents)
 - [How does a voice agent match its tone and emotion to the user?](https://outcomeschool.com/blog/emotion-matching-in-voice-agents)
