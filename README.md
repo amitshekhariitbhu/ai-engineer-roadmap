@@ -479,6 +479,7 @@ In this step, we will learn the hardware that runs AI models, where to deploy a 
 - [How do pronunciation dictionaries fix how TTS says names and brands?](https://outcomeschool.com/blog/pronunciation-dictionaries-for-tts)
 - [How does an ASR model produce partial and final transcripts?](https://outcomeschool.com/blog/partial-and-final-transcripts)
 - [How does keyword boosting help ASR recognize domain words?](https://outcomeschool.com/blog/keyword-boosting-in-asr)
+- [How does contextual biasing teach ASR to recognize rare words?](https://outcomeschool.com/blog/contextual-biasing-in-asr)
 - [How does chunked attention make a speech encoder stream?](https://outcomeschool.com/blog/chunked-attention-in-speech-encoders)
 - [How does the Token-and-Duration Transducer (TDT) speed up speech recognition?](https://outcomeschool.com/blog/token-and-duration-transducer-tdt)
 - [What is a Spoken Language Model?](https://outcomeschool.com/blog/spoken-language-model)
