@@ -428,6 +428,7 @@ In this step, we will learn how AI works with images and other types of data, an
 - [How do Image Embeddings work?](https://outcomeschool.com/blog/how-do-image-embeddings-work)
 - [How does CLIP work? Connecting Images and Text](https://outcomeschool.com/blog/contrastive-language-image-pretraining-clip)
 - [How does a Vision-Language Model (VLM) work?](https://outcomeschool.com/blog/vision-language-model-vlm)
+- [What are Vision-Language-Action (VLA) Models and How Do They Work?](https://outcomeschool.com/blog/vision-language-action-model-vla)
 - [What are Diffusion Models and How Do They Generate Images?](https://outcomeschool.com/blog/diffusion-models)
 - [How does flow matching train a generative model?](https://outcomeschool.com/blog/flow-matching)
 - [How does text-to-video generation work?](https://outcomeschool.com/blog/text-to-video-generation)
