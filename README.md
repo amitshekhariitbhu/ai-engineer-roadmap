@@ -210,6 +210,7 @@ In this step, we will learn what Generative AI is and how the Transformer, the a
 - [Positional Embeddings in LLMs](https://outcomeschool.substack.com/p/positional-embeddings-in-llms)
 - [What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained](https://outcomeschool.com/blog/positional-encoding-in-transformers)
 - [What is RoPE (Rotary Position Embedding)? The Math Behind It](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding)
+- [How do LLMs extend their Context Window? Position Interpolation and YaRN Explained](https://outcomeschool.com/blog/context-window-extension)
 - [What is the Feed-Forward Network in LLMs?](https://outcomeschool.com/blog/feed-forward-networks-in-llms)
 - [How does SwiGLU work?](https://outcomeschool.com/blog/swiglu)
 
