@@ -248,6 +248,7 @@ In this step, we will learn that not every language model is a large, text-gener
 
 - [What are Small Language Models (SLMs)?](https://outcomeschool.com/blog/small-language-models-slms)
 - [What are Large Reasoning Models (LRMs)?](https://outcomeschool.com/blog/large-reasoning-models)
+- [What is Test-Time Compute? How LLMs Think Longer to Get Better Answers](https://outcomeschool.com/blog/test-time-compute)
 - [What are Recursive Language Models (RLMs)?](https://outcomeschool.com/blog/recursive-language-models)
 - [How do Diffusion Language Models (DLMs) work?](https://outcomeschool.com/blog/how-do-diffusion-language-models-dlms-work)
 - [Jev and System One Models Explained](https://outcomeschool.com/blog/jev-and-system-one-models-explained)
