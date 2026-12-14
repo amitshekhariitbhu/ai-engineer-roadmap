@@ -142,6 +142,7 @@ In this step, we will learn what Machine Learning is, the different ways a machi
 - [How does learning to rank work?](https://outcomeschool.com/blog/learning-to-rank)
 - [What is Explainable AI?](https://outcomeschool.com/blog/explainable-ai-xai)
 - [How does Mechanistic Interpretability work?](https://outcomeschool.com/blog/mechanistic-interpretability)
+- [What are Sparse Autoencoders (SAEs)? How They Find Features Inside LLMs](https://outcomeschool.com/blog/sparse-autoencoder-sae)
 
 ### Step 2: Deep Learning and Neural Networks
 
