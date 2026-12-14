@@ -208,6 +208,7 @@ In this step, we will learn what Generative AI is and how the Transformer, the a
 - [What is Multi-Head Attention in Transformers?](https://outcomeschool.com/blog/multi-head-attention-in-transformers)
 - [What is Cross Attention in Transformers?](https://outcomeschool.com/blog/cross-attention-in-transformers)
 - [Positional Embeddings in LLMs](https://outcomeschool.substack.com/p/positional-embeddings-in-llms)
+- [What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained](https://outcomeschool.com/blog/positional-encoding-in-transformers)
 - [What is RoPE (Rotary Position Embedding)? The Math Behind It](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding)
 - [What is the Feed-Forward Network in LLMs?](https://outcomeschool.com/blog/feed-forward-networks-in-llms)
 - [How does SwiGLU work?](https://outcomeschool.com/blog/swiglu)
