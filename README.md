@@ -339,6 +339,7 @@ In this step, we will learn how an LLM goes from answering questions to actually
 
 - [What is an AI Agent? How It Works](https://outcomeschool.com/blog/ai-agent)
 - [What is Agentic AI? Agentic AI vs Generative AI Explained](https://outcomeschool.com/blog/agentic-ai-vs-generative-ai)
+- [LLM vs AI Agent](https://outcomeschool.com/blog/llm-vs-ai-agent)
 - [How does Function Calling work in LLMs?](https://outcomeschool.com/blog/how-does-function-calling-work-in-llms)
 - [What is an AI Agent Loop?](https://outcomeschool.com/blog/ai-agent-loop)
 - [What is a ReAct Agent?](https://outcomeschool.com/blog/react-agent)
