@@ -337,6 +337,7 @@ If you want a quick introduction to RAG before starting, watch: [AI Engineering 
 In this step, we will learn how an LLM goes from answering questions to actually doing work. We will start with a single agent, see how it uses tools and memory, and then move to systems where many agents work together.
 
 - [What is an AI Agent? How It Works](https://outcomeschool.com/blog/ai-agent)
+- [What is Agentic AI? Agentic AI vs Generative AI Explained](https://outcomeschool.com/blog/agentic-ai-vs-generative-ai)
 - [How does Function Calling work in LLMs?](https://outcomeschool.com/blog/how-does-function-calling-work-in-llms)
 - [What is an AI Agent Loop?](https://outcomeschool.com/blog/ai-agent-loop)
 - [What is a ReAct Agent?](https://outcomeschool.com/blog/react-agent)
