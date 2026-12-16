@@ -312,6 +312,7 @@ If you want a quick introduction to RAG before starting, watch: [AI Engineering 
 - [How does Matryoshka Representation Learning work?](https://outcomeschool.com/blog/matryoshka-representation-learning)
 - [How does Cosine Similarity work?](https://outcomeschool.com/blog/cosine-similarity)
 - [How does a Vector Database work?](https://outcomeschool.com/blog/how-does-a-vector-database-work)
+- [Vector Database vs Relational Database](https://outcomeschool.com/blog/vector-database-vs-relational-database)
 - [How does Approximate Nearest Neighbor (ANN) Search work?](https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work)
 - [How does HNSW work?](https://outcomeschool.com/blog/hierarchical-navigable-small-world-hnsw)
 - [How does Product Quantization work?](https://outcomeschool.com/blog/product-quantization)
