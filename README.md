@@ -374,6 +374,7 @@ In this step, we will learn the engineering practices for building reliable agen
 - [AI Is Only as Good as Our Definition of Done](https://outcomeschool.com/blog/ai-is-only-as-good-as-our-definition-of-done)
 - [How does LangChain work?](https://outcomeschool.com/blog/how-does-langchain-work)
 - [How does LangGraph work?](https://outcomeschool.com/blog/how-does-langgraph-work)
+- [LangChain vs LangGraph vs LangSmith](https://outcomeschool.com/blog/langchain-vs-langgraph-vs-langsmith)
 - [How does Claude Code work?](https://outcomeschool.com/blog/how-does-claude-code-work)
 - [How does Cursor work?](https://outcomeschool.com/blog/how-does-cursor-work)
 
