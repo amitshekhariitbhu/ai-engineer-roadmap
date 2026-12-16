@@ -355,6 +355,7 @@ In this step, we will learn how an LLM goes from answering questions to actually
 - [How does ChatGPT remember you?](https://outcomeschool.com/blog/how-does-chatgpt-remember-you)
 - [What is MCP (Model Context Protocol)?](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol)
 - [MCP vs API](https://outcomeschool.com/blog/mcp-vs-api)
+- [What is an MCP Server and How Do You Build One?](https://outcomeschool.com/blog/mcp-server)
 - [What are Agent Skills?](https://outcomeschool.com/blog/what-are-agent-skills)
 - [What is OKF (Open Knowledge Format)?](https://outcomeschool.com/blog/what-is-okf-open-knowledge-format)
 - [What are Multi-Agent Systems?](https://outcomeschool.com/blog/multi-agent-systems)
