@@ -299,6 +299,7 @@ In this step, we will learn how to talk to an LLM so that it gives better answer
 - [How does Prompt Chaining work?](https://outcomeschool.com/blog/how-does-prompt-chaining-work)
 - [How does Prompt Caching work?](https://outcomeschool.com/blog/how-does-prompt-caching-work)
 - [What is Context Engineering?](https://outcomeschool.com/blog/context-engineering)
+- [Prompt Engineering vs Context Engineering](https://outcomeschool.com/blog/prompt-engineering-vs-context-engineering)
 - [How does Context Compaction work?](https://outcomeschool.com/blog/how-does-context-compaction-work)
 
 ### Step 9: Vector Search and Retrieval-Augmented Generation (RAG)
