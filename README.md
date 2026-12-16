@@ -256,6 +256,7 @@ In this step, we will learn that not every language model is a large, text-gener
 - [What are Recursive Language Models (RLMs)?](https://outcomeschool.com/blog/recursive-language-models)
 - [How do Diffusion Language Models (DLMs) work?](https://outcomeschool.com/blog/how-do-diffusion-language-models-dlms-work)
 - [Jev and System One Models Explained](https://outcomeschool.com/blog/jev-and-system-one-models-explained)
+- [Open-Source LLM vs Closed LLM](https://outcomeschool.com/blog/open-source-llm-vs-closed-llm)
 
 ### Step 7: Training, Fine-Tuning, and Alignment
 
