@@ -361,6 +361,7 @@ In this step, we will learn how an LLM goes from answering questions to actually
 - [What is an MCP Server and How Do You Build One?](https://outcomeschool.com/blog/mcp-server)
 - [MCP vs CLI](https://outcomeschool.com/blog/mcp-vs-cli)
 - [What are Agent Skills?](https://outcomeschool.com/blog/what-are-agent-skills)
+- [MCP vs Agent Skills](https://outcomeschool.com/blog/mcp-vs-agent-skills)
 - [What is OKF (Open Knowledge Format)?](https://outcomeschool.com/blog/what-is-okf-open-knowledge-format)
 - [What are Multi-Agent Systems?](https://outcomeschool.com/blog/multi-agent-systems)
 - [What are AI SubAgents?](https://outcomeschool.com/blog/ai-subagents)
