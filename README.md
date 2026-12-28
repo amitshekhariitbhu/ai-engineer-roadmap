@@ -383,6 +383,7 @@ In this step, we will learn the engineering practices for building reliable agen
 - [What is Loop Engineering?](https://outcomeschool.com/blog/what-is-loop-engineering)
 - [What is Graph Engineering?](https://outcomeschool.com/blog/what-is-graph-engineering)
 - [AI Is Only as Good as Our Definition of Done](https://outcomeschool.com/blog/ai-is-only-as-good-as-our-definition-of-done)
+- [What is Spec-Driven Development (SDD) with AI?](https://outcomeschool.com/blog/spec-driven-development-sdd)
 - [How does LangChain work?](https://outcomeschool.com/blog/how-does-langchain-work)
 - [How does LangGraph work?](https://outcomeschool.com/blog/how-does-langgraph-work)
 - [LangChain vs LangGraph vs LangSmith](https://outcomeschool.com/blog/langchain-vs-langgraph-vs-langsmith)
