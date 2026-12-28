@@ -387,6 +387,7 @@ In this step, we will learn the engineering practices for building reliable agen
 - [How does LangChain work?](https://outcomeschool.com/blog/how-does-langchain-work)
 - [How does LangGraph work?](https://outcomeschool.com/blog/how-does-langgraph-work)
 - [LangChain vs LangGraph vs LangSmith](https://outcomeschool.com/blog/langchain-vs-langgraph-vs-langsmith)
+- [What is Durable Execution for AI Agents?](https://outcomeschool.com/blog/durable-execution-for-ai-agents)
 - [How does Claude Code work?](https://outcomeschool.com/blog/how-does-claude-code-work)
 - [How does Cursor work?](https://outcomeschool.com/blog/how-does-cursor-work)
 
