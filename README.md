@@ -189,6 +189,7 @@ In this step, we will learn how a neural network actually learns. We will unders
 In this step, we will learn what Generative AI is and how the Transformer, the architecture behind every modern LLM, works from the inside. We will go from tokens to embeddings to attention, one piece at a time.
 
 - [What is Generative AI?](https://outcomeschool.com/blog/what-is-generative-ai)
+- [What is a Foundation Model?](https://outcomeschool.com/blog/foundation-model)
 - [How does an LLM work?](https://outcomeschool.com/blog/large-language-model-llm)
 - [How does ChatGPT work in Simple Terms?](https://outcomeschool.com/blog/chatgpt)
 - [Inside ChatGPT: What Happens After You Hit Enter](https://outcomeschool.substack.com/p/inside-chatgpt-what-happens-after)
